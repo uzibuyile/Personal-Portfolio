@@ -1,0 +1,13 @@
+RecordID,Factory,JobRole,EqualityScore,Classification
+EQ-001,Meiyo,Operations Analyst,-6,Fair
+EQ-002,Meiyo,Production Technician,14,Unfair
+EQ-003,Seiko,Team Supervisor,24,Highly Discriminative
+EQ-004,Seiko,Quality Inspector,-18,Unfair
+EQ-005,Berlin,Data Clerk,3,Fair
+EQ-006,Berlin,Maintenance Technician,-27,Highly Discriminative
+EQ-007,Shenzhen,Warehouse Coordinator,10,Fair
+EQ-008,Shenzhen,Production Planner,16,Unfair
+EQ-009,Meiyo,Inventory Controller,-12,Unfair
+EQ-010,Seiko,Process Engineer,7,Fair
+EQ-011,Berlin,Shift Manager,22,Highly Discriminative
+EQ-012,Shenzhen,Logistics Analyst,-4,Fair
