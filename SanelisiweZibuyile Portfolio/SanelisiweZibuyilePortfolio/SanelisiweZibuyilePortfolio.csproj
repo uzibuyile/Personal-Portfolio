@@ -154,6 +154,8 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
+    <Content Include="Analytics\Deloitte_Telemetry_Practice.csv" />
+    <Content Include="Analytics\Deloitte_Equality_Practice.csv" />
     <Content Include="Images\Clinic Screenshots\01_Desktop_Admin_Dashboard.png" />
     <Content Include="Images\Clinic Screenshots\01_Desktop_Sign_In.png" />
     <Content Include="Images\Clinic Screenshots\02_Staff_Directory.png" />
