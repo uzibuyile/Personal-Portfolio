@@ -21,6 +21,13 @@ obj/
 *.cache
 *.log
 
-# Publish and local environment files
+# Publish profiles and local environment files
 *.publishsettings
+*.publishsettings.user
+*.pubxml
 *.pubxml.user
+*.Publish.xml
+*.publish.xml
+.env
+.env.*
+!.env.example
