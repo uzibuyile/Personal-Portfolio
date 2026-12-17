@@ -20,6 +20,27 @@ jobs:
       - name: Set up MSBuild
         uses: microsoft/setup-msbuild@v2
 
+      - name: Validate project content files
+        shell: pwsh
+        run: |
+          $projectDir = Join-Path $env:GITHUB_WORKSPACE "SanelisiweZibuyile Portfolio/SanelisiweZibuyilePortfolio"
+          $projectPath = Join-Path $projectDir "SanelisiweZibuyilePortfolio.csproj"
+          [xml]$project = Get-Content -LiteralPath $projectPath -Raw
+          $namespaces = New-Object System.Xml.XmlNamespaceManager($project.NameTable)
+          $namespaces.AddNamespace("msbuild", "http://schemas.microsoft.com/developer/msbuild/2003")
+          $missing = @()
+          foreach ($item in $project.SelectNodes("//msbuild:Content | //msbuild:None", $namespaces)) {
+            $include = $item.GetAttribute("Include")
+            if ([string]::IsNullOrWhiteSpace($include) -or $include.Contains("*") -or $include.Contains("$(")) { continue }
+            $candidate = Join-Path $projectDir ($include -replace "\\", [System.IO.Path]::DirectorySeparatorChar)
+            if (-not (Test-Path -LiteralPath $candidate)) { $missing += $include }
+          }
+          if ($missing.Count -gt 0) {
+            Write-Error ("Missing project content files:`n" + ($missing -join "`n"))
+            exit 1
+          }
+          Write-Host "All explicitly included project content files are present."
+
       - name: Restore NuGet packages
         run: nuget restore "SanelisiweZibuyile Portfolio/SanelisiweZibuyilePortfolio/SanelisiweZibuyilePortfolio.sln"
 
