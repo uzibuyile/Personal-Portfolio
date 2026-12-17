@@ -158,7 +158,7 @@
     <Content Include="Images\Clinic Screenshots\01_Desktop_Sign_In.png" />
     <Content Include="Images\Clinic Screenshots\02_Staff_Directory.png" />
     <Content Include="Images\Clinic Screenshots\02_Web_Patient_Activation.jpg" />
-    <EmbeddedResource Include="Images\Clinic Screenshots\03_Patient_Registration_Editor.png" />
+    <Content Include="Images\Clinic Screenshots\03_Patient_Registration_Editor.png" />
     <Content Include="Images\Clinic Screenshots\04_Appointment_Booking_Editor.png" />
     <Content Include="Images\Clinic Screenshots\05_Consultation_Editor.png" />
     <Content Include="Images\Clinic Screenshots\05_Patient_Dashboard_Desktop.jpg" />
