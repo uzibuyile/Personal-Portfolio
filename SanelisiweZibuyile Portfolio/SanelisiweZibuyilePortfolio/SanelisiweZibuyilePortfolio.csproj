@@ -179,7 +179,6 @@
     <Content Include="Scripts\bootstrap.js" />
     <Content Include="Scripts\bootstrap.min.js" />
     <Content Include="Images\Clinic Screenshots\Reservoir_Hills_Clinic_Realistic_Demo_Screenshots.zip" />
-    <None Include="Properties\PublishProfiles\site118638-WebDeploy.pubxml" />
     <None Include="Scripts\jquery-3.7.0.intellisense.js" />
     <Content Include="Scripts\jquery-3.7.0.js" />
     <Content Include="Scripts\jquery-3.7.0.min.js" />
