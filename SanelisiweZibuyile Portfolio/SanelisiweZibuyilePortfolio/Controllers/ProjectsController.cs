@@ -13,9 +13,14 @@ namespace SanelisiweZibuyilePortfolio.Controllers
             return View();
         }
 
+        public ActionResult ReservoirHillsClinic()
+        {
+            return View("ReserviorHillClinic");
+        }
+
         public ActionResult ReserviorHillClinic()
         {
-            return View();
+            return RedirectToAction("ReservoirHillsClinic");
         }
 
         public ActionResult DeloitteAnalytics()
