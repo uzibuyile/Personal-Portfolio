@@ -52,10 +52,15 @@ The downloadable CSV files are fictional, illustrative practice datasets created
 
 The portfolio website itself is a presentation site; the clinic management system is a separate project documented within it.
 
+## Automated checks
+
+GitHub Actions runs on pushes and pull requests to `main`. It verifies that explicitly included project content files exist, restores NuGet packages, builds the Release configuration and compiles the Razor views.
+
 ## Repository structure
 
 ```text
-SanelisiweZibuyilePortfolio/
+SanelisiweZibuyile Portfolio/
+└── SanelisiweZibuyilePortfolio/
 ├── Controllers/
 ├── Views/
 │   ├── Home/
