@@ -4,7 +4,7 @@
 }
 
 <section class="case-hero section-shell">
-	<a href="@Url.Action("Index", "Home")" class="back-to-home">
+	<a href="@Url.Action("Index", "Home")" class="back-link">
 		← Back to Home
 	</a>
 
@@ -168,7 +168,7 @@
 		<h2>Operational telemetry:<br /><em>where is downtime concentrated?</em></h2>
 
 		<p>
-			The practice scenario models a manufacturing client with four factories and multiple machine types. Each telemetry reading records a machine status at a ten-minute interval. The analysis translates unhealthy readings into potential downtime minutes, then compares the results by factory and device type.
+			The illustrative practice scenario models a manufacturing client with four factories and multiple machine types. The accompanying CSV groups fictional unhealthy-reading counts by factory and machine type. Each count represents a ten-minute interval, allowing potential downtime to be calculated and compared across locations and equipment.
 		</p>
 
 		<div class="formula-card">
@@ -232,7 +232,7 @@
 		</div>
 
 		<p class="small-note">
-			The supplied workbook contains Tableau practice data and summaries.
+			The downloadable telemetry CSV contains fictional grouped practice data used to support this worked example. It is a summary dataset, not original Deloitte client data or raw simulation output.
 		</p>
 	</div>
 </section>
@@ -285,7 +285,7 @@
 		</div>
 
 		<p>
-			The workbook includes the raw illustrative records, formula-driven classifications and a summary view that counts each category. The purpose is to demonstrate transparent, repeatable logic rather than to draw conclusions about a real employer.
+			The downloadable equality CSV contains fictional practice records and their rule-based classifications. The purpose is to demonstrate transparent, repeatable logic rather than to draw conclusions about a real employer.
 		</p>
 	</div>
 </section>
@@ -342,21 +342,20 @@
 
 		<div class="credential-inline">
 			<div>
-				<span>CERTIFICATE</span>
-				<b>Deloitte Data Analytics Job Simulation</b>
-				<small>Forage · June 21, 2026</small>
+				<span>PRACTICE DATA · ILLUSTRATIVE ONLY</span>
+				<b>Explore the sample datasets</b>
+				<small>CSV files open in Excel and other spreadsheet tools.</small>
 			</div>
 
-			<a href="@Url.Content("~/Analytics/Deloitte_Data_Analytics_Practice.xlsx")" class="button button-dark" download>
-				Download practice workbook ↧
-			</a>
+			<div class="practice-downloads">
+				<a href="@Url.Content("~/Analytics/Deloitte_Telemetry_Practice.csv")" class="button button-dark" download>
+					Telemetry data ↧
+				</a>
+				<a href="@Url.Content("~/Analytics/Deloitte_Equality_Practice.csv")" class="button button-dark" download>
+					Equality data ↧
+				</a>
+			</div>
 		</div>
 	</div>
 </section>
 
-<section class="case-next">
-	<div class="section-shell">
-		
-		
-	</div>
-</section>
