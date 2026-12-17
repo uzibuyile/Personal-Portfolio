@@ -8,19 +8,19 @@ namespace SanelisiweZibuyilePortfolio.Controllers
 {
     public class ProjectsController : Controller
     {
-        // GET: Projects
         public ActionResult Index()
         {
             return View();
         }
+
         public ActionResult ReserviorHillClinic()
         {
             return View();
         }
 
         public ActionResult DeloitteAnalytics()
-{
-    return View();
-}
+        {
+            return View();
+        }
     }
 }
