@@ -1,0 +1,31 @@
+# Visual Studio / IDE state
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Build output
+[Bb]in/
+[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+
+# Publishing credentials and environment-specific profiles
+*.pubxml
+*.pubxml.user
+*.publishsettings
+*.publishsettings.user
+*.Publish.xml
+*.publish.xml
+.env
+.env.*
+!.env.example
+
+# Logs, caches and temporary files
+*.log
+*.cache
+*.tmp
+*.bak
