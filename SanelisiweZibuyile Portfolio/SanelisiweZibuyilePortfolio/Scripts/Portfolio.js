@@ -21,4 +21,21 @@
     nav.querySelectorAll("a").forEach(function (link) {
         link.addEventListener("click", closeNavigation);
     });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && nav.classList.contains("open")) {
+            closeNavigation();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener("click", function (event) {
+        if (!nav.classList.contains("open")) {
+            return;
+        }
+
+        if (!nav.contains(event.target) && !toggle.contains(event.target)) {
+            closeNavigation();
+        }
+    });
 })();
