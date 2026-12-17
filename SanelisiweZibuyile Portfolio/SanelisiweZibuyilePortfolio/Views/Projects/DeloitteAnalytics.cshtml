@@ -173,7 +173,7 @@
 
 		<div class="formula-card">
 			<span>CALCULATED FIELD · UNHEALTHY MINUTES</span>
-			<code>IF [Status] = "unhealthy" THEN 10 ELSE 0 END</code>
+			<code>[UnhealthyReadings] * [IntervalMinutes]</code>
 			<p>
 				Each unhealthy reading contributes ten potential downtime minutes, based on the assumed ten-minute interval.
 			</p>
@@ -278,7 +278,7 @@
 
 		<div class="formula-card">
 			<span>EXCEL FORMULA · EQUALITY CLASS</span>
-			<code>=IF(ABS(C2)&lt;=10,"Fair",IF(ABS(C2)&lt;=20,"Unfair","Highly Discriminative"))</code>
+			<code>=IF(ABS(D2)&lt;=10,"Fair",IF(ABS(D2)&lt;=20,"Unfair","Highly Discriminative"))</code>
 			<p>
 				The absolute value makes the classification symmetrical for positive and negative scores.
 			</p>
