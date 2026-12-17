@@ -33,3 +33,9 @@
 .list-image.clinic-visual{background:#e4d9d7}
 
 .credential-inline>.practice-downloads{flex-direction:row;align-items:center}
+
+/* Accessibility and keyboard navigation */
+.skip-link{position:absolute;top:12px;left:12px;z-index:1000;padding:10px 16px;background:var(--plum);color:#fff;border-radius:3px;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0);outline:3px solid var(--champagne);outline-offset:3px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
