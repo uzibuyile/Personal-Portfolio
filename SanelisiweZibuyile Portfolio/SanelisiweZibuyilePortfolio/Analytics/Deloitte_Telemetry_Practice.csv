@@ -1,0 +1,13 @@
+Factory,MachineType,UnhealthyReadings,IntervalMinutes,PotentialDowntimeMinutes
+Meiyo,CNC Machine,48,10,480
+Meiyo,Conveyor,36,10,360
+Meiyo,Hydraulic Press,32,10,320
+Seiko,CNC Machine,72,10,720
+Seiko,Conveyor,58,10,580
+Seiko,Hydraulic Press,42,10,420
+Berlin,CNC Machine,40,10,400
+Berlin,Conveyor,28,10,280
+Berlin,Hydraulic Press,30,10,300
+Shenzhen,CNC Machine,55,10,550
+Shenzhen,Conveyor,45,10,450
+Shenzhen,Hydraulic Press,40,10,400
