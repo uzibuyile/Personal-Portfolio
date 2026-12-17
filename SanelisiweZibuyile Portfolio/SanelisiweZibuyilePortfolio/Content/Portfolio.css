@@ -39,3 +39,7 @@
 .skip-link:focus{transform:translateY(0);outline:3px solid var(--champagne);outline-offset:3px}
 :focus-visible{outline:2px solid var(--rose);outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.contact-links a{display:inline-flex;align-items:center;gap:9px;transition:color .2s}
+.contact-links a:hover{color:#fff}
+.contact-links svg,.contact-links img{width:19px;height:19px;display:block;flex:0 0 19px;margin:0;filter:brightness(0) invert(1)}
