@@ -1,5 +1,7 @@
 # Sanelisiwe Zibuyile Mvula — Portfolio
 
+[![Build ASP.NET MVC portfolio](https://github.com/uzibuyile/Personal-Portfolio/actions/workflows/build.yml/badge.svg)](https://github.com/uzibuyile/Personal-Portfolio/actions/workflows/build.yml)
+
 A personal portfolio presenting academic and practical work across business analysis, information systems, software development and data analysis.
 
 ## Overview
